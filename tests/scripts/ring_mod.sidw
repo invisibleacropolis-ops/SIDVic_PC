@@ -1,0 +1,12 @@
+# Ring modulation: voice 1 triangle + ring, modulated by voice 3 at $0800 (voice 3 ungated).
+model 6581
+duration 1.0
+@0 w 18 0f
+@0 w 05 00
+@0 w 06 f0
+@0 w 00 d6
+@0 w 01 1c
+@0 w 0e 00
+@0 w 0f 08
+@0 w 04 15
+@788198 w 04 14

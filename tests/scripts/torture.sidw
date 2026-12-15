@@ -1,0 +1,28 @@
+# Torture: all voices freq ffff with sync+ring, resonance 15, all voices filtered, LP+BP+HP, volume 15, cutoff swept up and down.
+model 6581
+duration 1.0
+@0 w 18 7f
+@0 w 17 f7
+@0 w 00 ff
+@0 w 01 ff
+@0 w 02 00
+@0 w 03 08
+@0 w 05 00
+@0 w 06 f0
+@0 w 07 ff
+@0 w 08 ff
+@0 w 09 00
+@0 w 0a 08
+@0 w 0c 00
+@0 w 0d f0
+@0 w 0e ff
+@0 w 0f ff
+@0 w 10 00
+@0 w 11 08
+@0 w 13 00
+@0 w 14 f0
+@0 w 04 17
+@0 w 0b 47
+@0 w 12 27
+@0 ramp cutoff 000 7ff 492624 500
+@492624 ramp cutoff 7ff 000 492624 500

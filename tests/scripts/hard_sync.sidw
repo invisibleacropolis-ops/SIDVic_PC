@@ -1,0 +1,12 @@
+# Hard sync: voice 1 saw + sync to voice 3 ($0800); voice 1 freq swept $1000->$4000.
+model 6581
+duration 1.5
+@0 w 18 0f
+@0 w 05 00
+@0 w 06 f0
+@0 w 00 d6
+@0 w 01 1c
+@0 w 0e 00
+@0 w 0f 08
+@0 w 04 23
+@0 ramp freq1 1000 4000 1400000 1000

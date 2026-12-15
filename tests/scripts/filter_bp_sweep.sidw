@@ -1,0 +1,11 @@
+# Band-pass, resonance 8, voice 1 noise; cutoff swept 000->7ff.
+model 6581
+duration 3.0
+@0 w 05 00
+@0 w 06 f0
+@0 w 00 00
+@0 w 01 40
+@0 w 04 81
+@0 w 17 81
+@0 w 18 2f
+@0 ramp cutoff 000 7ff 2900000 1000

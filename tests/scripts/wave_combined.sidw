@@ -1,0 +1,15 @@
+# Combined waveforms on voice 1: tri+saw, tri+pulse, saw+pulse, tri+saw+pulse (pw 800).
+model 6581
+duration 1.5
+@0 w 18 0f
+@0 w 05 00
+@0 w 06 f0
+@0 w 00 d6
+@0 w 01 1c
+@0 w 02 00
+@0 w 03 08
+@0 w 04 31
+@300000 w 04 51
+@600000 w 04 61
+@900000 w 04 71
+@1300000 w 04 70

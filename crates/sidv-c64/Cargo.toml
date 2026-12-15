@@ -1,0 +1,23 @@
+[package]
+name = "sidv-c64"
+version = "0.1.0"
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+homepage.workspace = true
+description = "SIDVicious C64 machine: cycle-stepped 6510 CPU and the hardware around the SID"
+
+[lib]
+name = "sidv_c64"
+
+[features]
+default = ["std"]
+# File loading only; the emulation itself is no_std + alloc.
+std = ["sidv-core/std"]
+
+[dependencies]
+sidv-core = { path = "../sidv-core", default-features = false, features = ["alloc", "libm", "ekv-filter"] }
+
+[dev-dependencies]
+serde_json = "1"

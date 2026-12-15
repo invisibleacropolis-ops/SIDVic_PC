@@ -1,0 +1,42 @@
+[package]
+name = "sidv-app"
+version = "0.1.0"
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+homepage.workspace = true
+keywords.workspace = true
+categories.workspace = true
+description = "SIDVicious desktop synthesizer & SID player with 16-bit pixel-art console GUI"
+
+[[bin]]
+name = "sidvicious"
+path = "src/main.rs"
+
+[lib]
+name = "sidv_app"
+path = "src/lib.rs"
+
+[dependencies]
+sidv-c64 = { path = "../sidv-c64" }
+sidv-cli = { path = "../sidv-cli" }
+anyhow = "1"
+cpal = "0.17"
+rtrb = "0.3"
+sidv-control = { path = "../sidv-control" }
+sidv-core = { path = "../sidv-core" }
+sidv-fw = { path = "../sidv-fw" }
+eframe = "0.31"
+rfd = "0.15"
+image = { version = "0.25", default-features = false, features = ["png"] }
+midir = "0.11"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+# The SIDVicious port (Windows MIDI Services; bindings in src/midi2_bindings.rs).
+[target.'cfg(windows)'.dependencies]
+windows = { version = "0.62", features = ["Foundation", "Foundation_Collections", "Devices_Enumeration", "Data_Json", "Win32_System_WinRT"] }
+windows-core = "0.62"
+windows-collections = "0.3"
+windows-future = "0.3"

@@ -1,0 +1,10 @@
+# Noise lock-up: noise+triangle combined for 0.5 s (zeroes shift-register bits), then noise alone.
+model 6581
+duration 1.0
+@0 w 18 0f
+@0 w 05 00
+@0 w 06 f0
+@0 w 00 d6
+@0 w 01 1c
+@0 w 04 91
+@492624 w 04 81

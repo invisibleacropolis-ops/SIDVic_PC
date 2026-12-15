@@ -1,0 +1,7 @@
+# pinned C++ reference; warm-up: all CR=28, 3 cycles, CR=00, 2 cycles
+model 6581
+duration 0.081197830394
+@0 w 0e ff
+@0 w 0f ff
+@0 w 12 20
+@40 w 12 00

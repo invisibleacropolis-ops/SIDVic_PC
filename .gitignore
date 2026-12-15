@@ -1,0 +1,24 @@
+# Rust build output
+/target/
+**/*.rs.bk
+*.pdb
+
+# Scratch renders and exports
+/*.wav
+/*.csv
+/out/
+/renders/
+
+# Editors and IDEs
+.vscode/
+.idea/
+*.swp
+*~
+
+# OS clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log

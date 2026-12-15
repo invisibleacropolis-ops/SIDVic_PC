@@ -1,0 +1,22 @@
+[workspace]
+resolver = "3"
+members = ["crates/*"]
+
+[workspace.package]
+edition = "2024"
+license = "GPL-3.0-or-later"
+authors = ["Invisible Acropolis <invisibleacropolis@gmail.com>"]
+repository = "https://github.com/invisibleacropolis-ops/SIDVic_PC"
+homepage = "https://github.com/invisibleacropolis-ops/SIDVic_PC"
+keywords = ["c64", "sid", "synthesizer", "dsp", "emulator"]
+categories = ["multimedia::audio", "emulators"]
+
+[profile.dev.package.sidv-core]
+opt-level = 2   # golden renders are too slow at opt-level 0; overflow checks stay on
+
+[profile.dev.package.sidv-c64]
+opt-level = 2   # long CPU conformance runs; overflow checks stay on
+
+[profile.release]
+lto = "thin"
+codegen-units = 1

@@ -1,0 +1,6 @@
+* text=auto eol=lf
+*.wav binary
+*.sid binary
+*.png binary
+*.dll binary
+*.pri binary

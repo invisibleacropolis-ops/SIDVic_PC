@@ -1,0 +1,10 @@
+# Voice 1 triangle at $1CD6 (~433 Hz PAL), gate off at 0.8 s.
+model 6581
+duration 1.0
+@0 w 18 0f
+@0 w 05 00
+@0 w 06 f0
+@0 w 00 d6
+@0 w 01 1c
+@0 w 04 11
+@788198 w 04 10

@@ -1,0 +1,15 @@
+[package]
+name = "sidv-control"
+version = "0.1.0"
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+homepage.workspace = true
+description = "SIDVicious control layer: parameters, register mapping, realtime command queue"
+
+[lib]
+name = "sidv_control"
+
+[dependencies]
+libm = "0.2"
